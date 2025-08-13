@@ -1,6 +1,5 @@
 # GoTaskHub
 
-![CI](https://github.com/<seu-usuario-ou-org>/gotaskhub/actions/workflows/ci.yml/badge.svg)
 
 GoTaskHub é uma API backend para gerenciamento de tarefas (to-do), escrita em Go, com autenticação JWT, persistência em PostgreSQL, cache em Redis, testes automatizados, arquitetura limpa e documentação Swagger.
 
