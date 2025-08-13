@@ -1,0 +1,3 @@
+-- Exemplo de seed opcional para o banco
+-- Pode ser referenciado no docker-compose se desejar popular dados
+-- INSERT INTO users (email, password) VALUES ('admin@gotaskhub.com', 'hash');
